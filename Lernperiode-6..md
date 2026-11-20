@@ -155,9 +155,9 @@ Beispiele:
 - [ ] noch nicht erledigte Aufgabe
 - [x] erledigte Aufgabe
 -->
-- [ ] Lektion 5 Abschliessesn und denn abschliessesden Test bestehen
+- [X] Lektion 5 Abschliessesn und denn abschliessesden Test bestehen
 - [ ] Lektion 6 Abschliessesn und denn abschliessesden Test bestehen
-- [ ] Mich in dem schreiben von messbaren Zielen verbessern und bessere Konzentration haben als letzte woche 
+- [X] Mich in dem schreiben von messbaren Zielen verbessern und bessere Konzentration haben als letzte woche 
  
 
 
@@ -168,9 +168,7 @@ und wieso? Was konnten Sie daraus für Ihr Vorgehen lernen?
 Nicht wiederholen, was die Checkboxen schon aussagen.
 Umfang: 50 - 100 Wörter (ungefähr 3 - 6 Sätze)
 -->
-
-...Ihr Text...
-
+Ich konnte am Anfang sehr konzentriert Arbeiten danach hat es aber etwas Nachgelassen. Ich denke ich habe trotzdem viel gelernt und denke ich kann im folgenden Lerntag denn Kurs abschliessen. Ich konnte meine Tagesziele nicht alle erreichen weil ich etwas länger bei der 5ten Lektion hatte als gedacht. Ich konnte das Ziel trotzdem nur knap nicht erreichen weil ich schon 50% in der Lektion 6 habe 
 
 ### Planung 27.11.2026
 <!--
@@ -182,9 +180,9 @@ Beispiele:
 - [ ] noch nicht erledigte Aufgabe
 - [x] erledigte Aufgabe
 -->
-- [ ] 
-- [ ] 
-- [ ] 
+- [ ] Lektion 6 abschliessen und denn abschliessenden Test bestehen 
+- [ ] Das Schlussprojekt im Kurs machen und die dazu gegeben Kriterien von Cisco erfüllen
+- [ ] Mich in dem schreiben von messbaren Zielen verbessern und bessere Konzentration haben als letzte woche
 
 
 #### Tagesreflexion
