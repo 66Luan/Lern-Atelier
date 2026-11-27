@@ -180,9 +180,9 @@ Beispiele:
 - [ ] noch nicht erledigte Aufgabe
 - [x] erledigte Aufgabe
 -->
-- [ ] Lektion 6 abschliessen und denn abschliessenden Test bestehen 
+- [X] Lektion 6 abschliessen und denn abschliessenden Test bestehen 
 - [ ] Das Schlussprojekt im Kurs machen und die dazu gegeben Kriterien von Cisco erfüllen
-- [ ] Mich in dem schreiben von messbaren Zielen verbessern und bessere Konzentration haben als letzte woche
+- [X] Mich in dem schreiben von messbaren Zielen verbessern und bessere Konzentration haben als letzte woche
 
 
 #### Tagesreflexion
@@ -193,7 +193,7 @@ Nicht wiederholen, was die Checkboxen schon aussagen.
 Umfang: 50 - 100 Wörter (ungefähr 3 - 6 Sätze)
 -->
 
-...Ihr Text...
+Ich konnte heute Konzentriert arbeite und denn Kurs abschliessen das Abschlussprojekt dauert noch etwas ich sollte es nächste Lernperiodentag abschliessen ich konnte diese Lektion in meinem Ermessen eher weniger spannendes Lernen da in Lektion 6 nur noch kleiner Sachen für die man Javascript etc. braucht was mir jetzt noch nichts bringt 
 
 ### Planung 04.12.2026
 <!--
@@ -205,9 +205,9 @@ Beispiele:
 - [ ] noch nicht erledigte Aufgabe
 - [x] erledigte Aufgabe
 -->
-- [ ] 
-- [ ] 
-- [ ] 
+- [ ] HTML Project beenden und die Anforderungen von Cisco zum Project erfüllen 
+- [ ] Den CSS Kurs beginnen und mein CSS wissen mit einem kleinen AI erstellten Test wieder in Erinnernung rufen
+- [ ] Mich in dem schreiben von messbaren Zielen verbessern 
 
 
 #### Tagesreflexion
