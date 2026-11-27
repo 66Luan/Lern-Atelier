@@ -133,7 +133,7 @@ Beispiele:
 -->
 - [X] Lektion 3 Abschliesen und denn abschliessenden Test bestehen 
 - [X] Lektion 4 Abschliessesn und denn abschliessesden Test bestehen
-- [-] Lektion 5 Abschliessesn und denn abschliessesden Test bestehen
+- [ ] Lektion 5 Abschliessesn und denn abschliessesden Test bestehen
 - [X] Mich in dem schreiben von messbaren Zielen verbessern und bessere Konzentration haben als letzte woche 
 
 #### Tagesreflexion
