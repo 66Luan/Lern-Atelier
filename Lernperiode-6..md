@@ -205,9 +205,9 @@ Beispiele:
 - [ ] noch nicht erledigte Aufgabe
 - [x] erledigte Aufgabe
 -->
-- [ ] HTML Project beenden und die Anforderungen von Cisco zum Project erfüllen 
+- [X] HTML Project beenden und die Anforderungen von Cisco zum Project erfüllen 
 - [ ] Den CSS Kurs beginnen und mein CSS wissen mit einem kleinen AI erstellten Test wieder in Erinnernung rufen
-- [ ] Mich in dem schreiben von messbaren Zielen verbessern 
+- [X] Mich in dem schreiben von messbaren Zielen verbessern 
 
 
 #### Tagesreflexion
@@ -217,8 +217,8 @@ und wieso? Was konnten Sie daraus für Ihr Vorgehen lernen?
 Nicht wiederholen, was die Checkboxen schon aussagen.
 Umfang: 50 - 100 Wörter (ungefähr 3 - 6 Sätze)
 -->
+Ich habe meine Ziele zwar nicht alle erreicht, aber ich konnte mich heute sehr gut konzentrieren und wurde fast nicht abgelenkt. Ich habe das Gelernte in meinem Projekt wiederverwendet und konnte es mir so wieder ins Gedächtnis rufen.
 
-...Ihr Text...
 
 ### Planung 11.12.2026
 <!--
@@ -230,9 +230,9 @@ Beispiele:
 - [ ] noch nicht erledigte Aufgabe
 - [x] erledigte Aufgabe
 -->
-- [ ] 
-- [ ] 
-- [ ] 
+- [ ] Den CSS Kurs beginnen und mein CSS wissen mit einem kleinen AI erstellten Test wieder in Erinnernung rufen
+- [ ] Die erste Lektion im CSS Kurs absolvieren und denn Abschlusstest bestehen
+- [ ] Die zweite Lektion im CSS Kurs absolvieren und denn Abschlusstest bestehen
 
 
 #### Tagesreflexion
