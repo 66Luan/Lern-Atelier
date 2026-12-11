@@ -230,8 +230,8 @@ Beispiele:
 - [ ] noch nicht erledigte Aufgabe
 - [x] erledigte Aufgabe
 -->
-- [ ] Den CSS Kurs beginnen und mein CSS wissen mit einem kleinen AI erstellten Test wieder in Erinnernung rufen
-- [ ] Die erste Lektion im CSS Kurs absolvieren und denn Abschlusstest bestehen
+- [x] Den CSS Kurs beginnen und mein CSS wissen mit einem kleinen AI erstellten Test wieder in Erinnernung rufen
+- [x] Die erste Lektion im CSS Kurs absolvieren und denn Abschlusstest bestehen
 - [ ] Die zweite Lektion im CSS Kurs absolvieren und denn Abschlusstest bestehen
 
 
@@ -243,7 +243,7 @@ Nicht wiederholen, was die Checkboxen schon aussagen.
 Umfang: 50 - 100 Wörter (ungefähr 3 - 6 Sätze)
 -->
 
-...Ihr Text...
+Ich konnte heute konzentriert arbeiten, ungefähr gleich wie letzte Woche, und bin gut vorangekommen. Ich habe mit dem neuen CSS-Kurs begonnen, bin aber nicht ganz ans Ende meiner Ziele gekommen. Die Lektion 2 habe ich nicht mehr geschafft. Ich musste aber auch noch Dinge erledigen, die nicht in den Zielen stehen, zum Beispiel ein Gespräch und kleine Änderungen an meinem HTML-Projekt.
 
 ### Planung 18.12.2026
 <!--
@@ -255,9 +255,9 @@ Beispiele:
 - [ ] noch nicht erledigte Aufgabe
 - [x] erledigte Aufgabe
 -->
-- [ ] 
-- [ ] 
-- [ ] 
+- [ ] Die zweite Lektion im CSS Kurs absolvieren und denn Abschlusstest bestehen
+- [ ] Die dritte Lektion im CSS Kurs absolvieren und denn Abschlusstest bestehen
+- [ ] Die Lernperiode erfolgreich abschliessen und alle Punkte im Repository abschliessen wie Lernperiodenreflexion
 
 
 #### Tagesreflexion
