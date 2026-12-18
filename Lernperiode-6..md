@@ -255,9 +255,9 @@ Beispiele:
 - [ ] noch nicht erledigte Aufgabe
 - [x] erledigte Aufgabe
 -->
-- [ ] Die zweite Lektion im CSS Kurs absolvieren und denn Abschlusstest bestehen
+- [X] Die zweite Lektion im CSS Kurs absolvieren und denn Abschlusstest bestehen
 - [ ] Die dritte Lektion im CSS Kurs absolvieren und denn Abschlusstest bestehen
-- [ ] Die Lernperiode erfolgreich abschliessen und alle Punkte im Repository abschliessen wie Lernperiodenreflexion
+- [X] Die Lernperiode erfolgreich abschliessen und alle Punkte im Repository abschliessen wie Lernperiodenreflexion
 
 
 #### Tagesreflexion
@@ -267,8 +267,7 @@ und wieso? Was konnten Sie daraus für Ihr Vorgehen lernen?
 Nicht wiederholen, was die Checkboxen schon aussagen.
 Umfang: 50 - 100 Wörter (ungefähr 3 - 6 Sätze)
 -->
-
-...Ihr Text...
+Heute war meine Konzentration tiefer als sonst, aber ich konnte trotzdem gut arbeiten und eine Lektion abschliessen. Die 3. Lektion habe ich jedoch nicht mehr geschafft. Trotzdem habe ich etwas erreicht und konnte Neues lernen.
 
 
 
@@ -286,4 +285,4 @@ Zukunft mit aus dieser Lernperiode?
 Umfang: 100 - 200 Wörter (ungefähr 6 - 12 Sätze)
 -->
 
-...Ihr Text...
+In dieser Lernperiode konnte ich viel Neues über Webdevelopment lernen. Ich habe den HTML-Kurs abgeschlossen und den CSS-Kurs begonnen, den ich in den Ferien noch fertig machen werde. Danach möchte ich mit JavaScript beginnen. Ausserdem habe ich eine neue Technik für konzentriertes Arbeiten kennengelernt, mit der ich meine Konzentration deutlich steigern konnte. Auch beim Schreiben meines Repositorys habe ich mich schrittweise verbessert und immer versucht, es noch besser zu machen.
